@@ -1,4 +1,4 @@
-# Rock-Paper-Scissors
+# jpg-to-png
 
 شرح مختصر پروژه
 
